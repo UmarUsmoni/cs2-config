@@ -1,0 +1,11 @@
+# Machine-specific local overrides & personal local tools
+local.cfg
+local-only/
+workshop-manager.html
+
+# Backups and temporary files
+*.bak
+*.pre-opt.bak
+*.log
+.DS_Store
+Thumbs.db

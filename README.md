@@ -1,6 +1,6 @@
 # CS2 Portable Config (`UmarUsmoni/cs2-config`)
 
-Самодостаточный, переносимый конфиг для **Counter-Strike 2** без внешних зависимостей (`arminc\` полностью объединён в один `autoexec.cfg`). Работает на любом ПК с сохранением всей мышечной памяти, биндов, прицела, viewmodel и сетевых настроек.
+Самодостаточный, переносимый конфиг для **Counter-Strike 2** без внешних зависимостей (`arminc\` объединён и разбит на лёгкие модули < 5 КБ каждый — `autoexec.cfg`, `cs2_aliases.cfg`, `cs2_secondbinds.cfg`, `cs2_binds.cfg`, `cs2_buybinds.cfg`, `cs2_settings.cfg`, `cs2_hud.cfg` — чтобы не упираться в лимит буфера Source 2 ~8 КБ на один `exec`). Работает на любом ПК с сохранением всей мышечной памяти, биндов, прицела, viewmodel и сетевых настроек.
 
 > **Принцип переносимости:** `autoexec.cfg` намеренно **не задаёт** разрешение экрана, частоту обновления (Hz), настройки качества графики и `fps_max`. Локальные параметры ПК выносятся в `local.cfg` (не отслеживается в Git).
 
@@ -14,7 +14,7 @@
 irm https://raw.githubusercontent.com/UmarUsmoni/cs2-config/main/install.ps1 | iex
 ```
 
-Скрипт автоматически найдёт папку Steam и `Counter-Strike Global Offensive\game\csgo\cfg\`, сделает бэкап существующего `autoexec.cfg` (если есть) и установит `autoexec.cfg` и `prac.cfg`. Файлы `cs2_video.txt` и `local.cfg` **не затрагиваются**.
+Скрипт автоматически найдёт папку Steam и `Counter-Strike Global Offensive\game\csgo\cfg\`, сделает бэкап существующих конфигов (если есть) и установит `autoexec.cfg`, `cs2_*.cfg` и `prac.cfg`. Файлы `cs2_video.txt` и `local.cfg` **не затрагиваются**.
 
 ### Параметры запуска в Steam
 Добавьте в свойства CS2 → Параметры запуска:

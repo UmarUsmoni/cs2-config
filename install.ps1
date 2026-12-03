@@ -71,7 +71,7 @@ if (-not $cs2CfgDir) {
 
 Write-Host "[OK] Найдена папка CS2 cfg: $cs2CfgDir" -ForegroundColor Green
 
-$files = @("autoexec.cfg", "prac.cfg")
+$files = @("autoexec.cfg", "cs2_aliases.cfg", "cs2_secondbinds.cfg", "cs2_binds.cfg", "cs2_buybinds.cfg", "cs2_settings.cfg", "cs2_hud.cfg", "prac.cfg")
 $utf8NoBom = New-Object System.Text.UTF8Encoding($false)
 
 foreach ($file in $files) {

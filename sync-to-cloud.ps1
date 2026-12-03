@@ -55,7 +55,9 @@ if (-not $cs2CfgDir) {
     exit 1
 }
 
-foreach ($file in @("autoexec.cfg", "prac.cfg")) {
+$cfgFiles = @("autoexec.cfg", "cs2_aliases.cfg", "cs2_secondbinds.cfg", "cs2_binds.cfg", "cs2_buybinds.cfg", "cs2_settings.cfg", "cs2_hud.cfg", "prac.cfg")
+
+foreach ($file in $cfgFiles) {
     $src = Join-Path $cs2CfgDir $file
     $dst = Join-Path $repoDir $file
     if (Test-Path $src) {
@@ -68,8 +70,8 @@ foreach ($file in @("autoexec.cfg", "prac.cfg")) {
 
 Push-Location $repoDir
 try {
-    git add autoexec.cfg prac.cfg
-    $changes = git status --porcelain autoexec.cfg prac.cfg
+    git add $cfgFiles
+    $changes = git status --porcelain $cfgFiles
     if (-not $changes) {
         Write-Host "[OK] Изменений нет, пуш не требуется." -ForegroundColor Cyan
         exit 0

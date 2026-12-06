@@ -72,10 +72,8 @@ irm https://raw.githubusercontent.com/UmarUsmoni/cs2-config/main/install.ps1 | i
 | `DEL` | Вернуть все покупки в раунде (`sellbackall`) |
 | `L` | Переключить прицел наблюдаемого игрока |
 | `P` | X-Ray в режиме наблюдателя |
-| `F1` | Голосование «ДА» (`vote option1`) |
-| `F2` | Голосование «НЕТ» (`vote option2`) |
-| `INSERT` | Вкл/выкл микрофон (`voice_modenable`) |
-| `END` | Цикл громкости (`0.35` → `0.60` → `0.85`) |
+| `F1` | Нативное голосование «ДА» (намеренно не забинжен, `unbind f1`) |
+| `F2` | Нативное голосование «НЕТ» (намеренно не забинжен, `unbind f2`) |
 | `F3` | Автопокупка (`autobuy`) |
 | `F4` | Анти-AFK движение по кругу (`afk-move`) |
 | `F5` | Режим клатча (`clutch_mode_toggle`) |
@@ -83,9 +81,8 @@ irm https://raw.githubusercontent.com/UmarUsmoni/cs2-config/main/install.ps1 | i
 | `F7` | Цикл игнорирования чата (`ignore-messages`) |
 | `F8` | Вкл/выкл радиосообщений (`ignore-radio`) |
 | `F9` | Фикс багов HUD/звука (`fixer`) |
-| `F10` | Pro Trainer Hub: старт / следующий этап тренировки (`train_start.cfg`) |
-| `F11` | Pro Trainer Hub: повтор этапа / активация `prac.cfg` (`train_retry.cfg`) |
-| `HOME` | Pro Trainer Hub: показать цель текущего этапа в консоли (`train_info.cfg`) |
+| `F10` | Вкл/выкл голосовой чат тиммейтов (`toggle-voice`) |
+| `F11` | Цикл громкости (`0.35` → `0.60` → `0.85`, `cycle-volume`) |
 | `PGUP` | Восстановить настройки звука (`reset-audio`) |
 | `PGDN` | Мгновенно выключить звук (`volume 0`) |
 | `I` или `/` | Перезагрузить `autoexec.cfg` |
@@ -112,4 +109,4 @@ irm https://raw.githubusercontent.com/UmarUsmoni/cs2-config/main/install.ps1 | i
 | `KP_/` / `KP_*` / `KP_-` / `KP_+` | Осколочная / Флешка / Дым / Молотов |
 
 ### Короткие консольные команды (алиасы)
-`t` (старт тренировки из меню), `tn` (след. этап), `tr` (повтор), `ti` (цель этапа), `d` (`disconnect`), `q` (`quit`), `r` (`retry`), `rs` (`mp_restartgame 1`), `s` (`status`), `cs` (Обычный), `comp` (Соревновательный), `wm` (Напарники), `ar` (Гонка вооружений), `dm` (Бой насмерть), `custom` (Пользовательский).
+`d` (`disconnect`), `q` (`quit`), `r` (`retry`), `rs` (`mp_restartgame 1`), `s` (`status`), `cs` (Обычный), `comp` (Соревновательный), `wm` (Напарники), `ar` (Гонка вооружений), `dm` (Бой насмерть), `custom` (Пользовательский).

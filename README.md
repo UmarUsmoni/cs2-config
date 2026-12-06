@@ -72,8 +72,10 @@ irm https://raw.githubusercontent.com/UmarUsmoni/cs2-config/main/install.ps1 | i
 | `DEL` | Вернуть все покупки в раунде (`sellbackall`) |
 | `L` | Переключить прицел наблюдаемого игрока |
 | `P` | X-Ray в режиме наблюдателя |
-| `F1` | Вкл/выкл микрофон (`voice_modenable`) |
-| `F2` | Цикл громкости (`0.35` → `0.60` → `0.85`) |
+| `F1` | Голосование «ДА» (`vote option1`) |
+| `F2` | Голосование «НЕТ» (`vote option2`) |
+| `INSERT` | Вкл/выкл микрофон (`voice_modenable`) |
+| `END` | Цикл громкости (`0.35` → `0.60` → `0.85`) |
 | `F3` | Автопокупка (`autobuy`) |
 | `F4` | Анти-AFK движение по кругу (`afk-move`) |
 | `F5` | Режим клатча (`clutch_mode_toggle`) |

@@ -81,6 +81,9 @@ irm https://raw.githubusercontent.com/UmarUsmoni/cs2-config/main/install.ps1 | i
 | `F7` | Цикл игнорирования чата (`ignore-messages`) |
 | `F8` | Вкл/выкл радиосообщений (`ignore-radio`) |
 | `F9` | Фикс багов HUD/звука (`fixer`) |
+| `F10` | Pro Trainer Hub: старт / следующий этап тренировки (`train_start.cfg`) |
+| `F11` | Pro Trainer Hub: повтор этапа / активация `prac.cfg` (`train_retry.cfg`) |
+| `HOME` | Pro Trainer Hub: показать цель текущего этапа в консоли (`train_info.cfg`) |
 | `PGUP` | Восстановить настройки звука (`reset-audio`) |
 | `PGDN` | Мгновенно выключить звук (`volume 0`) |
 | `I` или `/` | Перезагрузить `autoexec.cfg` |

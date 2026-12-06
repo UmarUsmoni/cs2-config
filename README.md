@@ -110,4 +110,4 @@ irm https://raw.githubusercontent.com/UmarUsmoni/cs2-config/main/install.ps1 | i
 | `KP_/` / `KP_*` / `KP_-` / `KP_+` | Осколочная / Флешка / Дым / Молотов |
 
 ### Короткие консольные команды (алиасы)
-`d` (`disconnect`), `q` (`quit`), `r` (`retry`), `rs` (`mp_restartgame 1`), `s` (`status`), `cs` (Обычный), `comp` (Соревновательный), `wm` (Напарники), `ar` (Гонка вооружений), `dm` (Бой насмерть), `custom` (Пользовательский).
+`t` (старт тренировки из меню), `tn` (след. этап), `tr` (повтор), `ti` (цель этапа), `d` (`disconnect`), `q` (`quit`), `r` (`retry`), `rs` (`mp_restartgame 1`), `s` (`status`), `cs` (Обычный), `comp` (Соревновательный), `wm` (Напарники), `ar` (Гонка вооружений), `dm` (Бой насмерть), `custom` (Пользовательский).
